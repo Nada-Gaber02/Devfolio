@@ -1,0 +1,85 @@
+
+@media screen and (min-width:400px) and (max-width:792px){
+    .bg-image .content-home p::after{
+        content: '';
+        font-size: 40px;
+        color: #ffff;
+        animation: paragraph 12s infinite;
+        position: relative;
+    }
+    .about-content h5::after{
+        content: '';
+        position: absolute;
+        width: 50%;
+        height: 3px;
+        background-color: blue;
+        top: 100%;
+        bottom: 0;
+        left: 0;
+        right: 0;
+    }
+}
+@media screen and (min-width:793px) and (max-width:824px){
+    .bg-image .content h1{
+        font-size: 72px;
+        color: #ffff;
+        width: 80%;
+        margin: auto;
+        text-align: center;
+    }
+    .bg-image .content p::after{
+        content: '';
+        font-size: 40px;
+        color: #ffff;
+        animation: paragraph 12s infinite;
+        position: relative;
+        bottom: 800%;
+    }
+}
+@media screen and (min-width:825px) and (max-width:991px){
+    .bg-image .content h1{
+        font-size: 10px;
+        color: #ffff;
+    }
+    .bg-image .content p::after{
+        content: '';
+        font-size: 40px;
+        color: #ffff;
+        animation: paragraph 12s infinite;
+        position: relative;
+    }
+}
+@media screen and (max-width:991px){
+    .nav-item .home{
+        position: relative;
+        color: #0078ff!important;
+    }
+    .nav-item .home::before{
+        content: '';
+        position: absolute;
+        background-color: #fff;
+        bottom: 1px;
+        left: 9px;
+        width: 0%;
+        height: 2px;
+        margin: 0;
+    }
+    .nav-item .about{
+        position: relative;
+        color: #4e4e4e!important;
+    }
+    .nav-item .about:hover::after{
+        width: 0%;
+    }
+    .nav-item .dropdown-line{
+        position: relative;
+        color: #4e4e4e!important;
+    }
+    .nav-item .dropdown-line:hover::after{
+        width: 0%;
+    }
+    ul{
+        background-color: #fff;
+        height: 90vh;
+    }
+}
